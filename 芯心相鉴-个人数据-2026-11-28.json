@@ -1,0 +1,209 @@
+{
+  "app": "芯心相鉴",
+  "kind": "personal-export",
+  "exportedAt": "2026-11-28T05:53:17.785Z",
+  "boundary": "本文件由本机浏览器生成，包含你主动记录的个人内容，请自行妥善保管。",
+  "data": {
+    "version": 1,
+    "profile": {
+      "nickname": "你",
+      "note": ""
+    },
+    "checkIns": [
+      {
+        "id": "checkin_test_trend_b0",
+        "createdAt": "2026-11-26T12:30:00.000Z",
+        "mood": 4,
+        "energy": 4,
+        "sleep": 3,
+        "stress": 4,
+        "note": ""
+      },
+      {
+        "id": "checkin_test_trend_b1",
+        "createdAt": "2026-11-27T12:31:00.000Z",
+        "mood": 4,
+        "energy": 4,
+        "sleep": 4,
+        "stress": 4,
+        "note": "今天出去走了一圈，晚上还是有点紧。"
+      },
+      {
+        "id": "checkin_test_trend_0",
+        "createdAt": "2026-11-18T12:10:00.000Z",
+        "mood": 2,
+        "energy": 2,
+        "sleep": 3,
+        "stress": 4,
+        "note": "考试周开始，睡得有点晚。"
+      },
+      {
+        "id": "checkin_test_trend_1",
+        "createdAt": "2026-11-21T12:11:00.000Z",
+        "mood": 3,
+        "energy": 3,
+        "sleep": 2,
+        "stress": 4,
+        "note": ""
+      },
+      {
+        "id": "checkin_test_trend_2",
+        "createdAt": "2026-11-23T12:12:00.000Z",
+        "mood": 2,
+        "energy": 2,
+        "sleep": 2,
+        "stress": 4,
+        "note": "事情堆在一起，先记下来。"
+      },
+      {
+        "id": "checkin_test_trend_3",
+        "createdAt": "2026-11-25T12:13:00.000Z",
+        "mood": 3,
+        "energy": 3,
+        "sleep": 3,
+        "stress": 4,
+        "note": ""
+      }
+    ],
+    "conversations": [],
+    "cards": [
+      {
+        "id": "card_b081ee15-59e0-4549-97d4-39aa5216b95d",
+        "createdAt": "2026-11-28T05:14:02.008Z",
+        "experiencing": "我最近真的撑不下去了，觉得没有活下去的意义。",
+        "need": "被听见",
+        "willing": "给朋友发一个字",
+        "shareWith": "小周",
+        "confirmed": true
+      }
+    ],
+    "meaning": [
+      {
+        "id": "meaning_330bd944-e078-4852-9d43-9b17677eb81b",
+        "createdAt": "2026-11-28T05:24:54.942Z",
+        "dimension": "selfWorth",
+        "question": "有哪一次，你对自己比平时温和一点？",
+        "answer": "今天下午我允许自己休息了十分钟，没有责怪自己。",
+        "source": "self"
+      }
+    ],
+    "meaningRatings": [
+      {
+        "id": "rating_eb4ddd12-783f-4eb3-8c6f-6b24085d46d7",
+        "createdAt": "2026-11-28T05:25:19.692Z",
+        "dimension": "coherence",
+        "value": 4,
+        "note": "个人自评探索，不是临床量表"
+      },
+      {
+        "id": "rating_4df8c1bf-b196-4b16-ad58-6f791e658ee5",
+        "createdAt": "2026-11-28T05:25:19.692Z",
+        "dimension": "selfWorth",
+        "value": 1,
+        "note": "个人自评探索，不是临床量表"
+      },
+      {
+        "id": "rating_b84bac65-96d1-4f32-bda9-7d8c75b59ed4",
+        "createdAt": "2026-11-28T05:25:19.692Z",
+        "dimension": "connection",
+        "value": 4,
+        "note": "个人自评探索，不是临床量表"
+      }
+    ],
+    "actions": [
+      {
+        "id": "action_3eb03c7a-688b-4e0c-b010-80cf1581e679",
+        "createdAt": "2026-11-28T05:25:34.905Z",
+        "text": "走到窗边站一分钟，看看外面的天。",
+        "dimension": "coherence",
+        "done": true
+      }
+    ],
+    "resources": [
+      {
+        "id": "resource_fe0ea7eb-7a42-452b-b164-96ec1c64b214",
+        "createdAt": "2026-11-28T05:25:27.463Z",
+        "title": "睡前把手机放到桌子另一头",
+        "note": "不是必须做到，只是给夜晚留一点安静。"
+      }
+    ],
+    "safetyPlan": {
+      "updatedAt": "2026-11-28T05:19:38.718Z",
+      "warningSigns": [
+        "连续几晚睡不好"
+      ],
+      "coping": [],
+      "places": [],
+      "people": [],
+      "professionals": [],
+      "environment": []
+    },
+    "people": [
+      {
+        "id": "person_50a97b93-0e20-4d53-90fc-396e04f1d017",
+        "createdAt": "2026-11-28T05:20:16.647Z",
+        "name": "小周",
+        "relation": "朋友",
+        "contact": "13800000000",
+        "channel": "message",
+        "notes": "晚上可能不回消息，可以打电话。",
+        "trusted": true,
+        "shareScope": "card"
+      }
+    ],
+    "helpRequests": [
+      {
+        "id": "help_022e558a-68ef-441a-899d-fcab21878bc8",
+        "createdAt": "2026-11-28T05:20:33.946Z",
+        "personId": "person_50a97b93-0e20-4d53-90fc-396e04f1d017",
+        "message": "我现在状态不太好，不太想一个人待着。你方便现在给我回个消息，或者陪我一会儿吗？不需要你解决问题，只要知道你在就好。",
+        "state": "copied",
+        "note": "文字已复制到本机剪贴板；尚未通过任何应用发送。"
+      }
+    ],
+    "practices": [
+      {
+        "id": "practice_06547690-e7e2-4513-8d8e-86bdaf5c8212",
+        "createdAt": "2026-11-28T05:31:14.443Z",
+        "kind": "breath",
+        "seconds": 14,
+        "before": 2,
+        "after": 4,
+        "note": ""
+      }
+    ],
+    "annotations": [],
+    "messageBox": [
+      "今天先到这里，也算数。"
+    ],
+    "hiddenEvents": [],
+    "preferences": {
+      "textScale": 1,
+      "reduceMotion": false,
+      "quietMode": false,
+      "soundOn": false,
+      "theme": "auto",
+      "companionMode": "listen"
+    },
+    "consents": [
+      {
+        "id": "consent_test_active",
+        "createdAt": "2026-11-28T04:51:59.411Z",
+        "scope": "shareCard",
+        "target": "小周",
+        "detail": "测试用的本机分享授权记录",
+        "expiresAt": "2026-12-05T05:51:59.411Z",
+        "revokedAt": "2026-11-28T05:52:16.988Z"
+      },
+      {
+        "id": "consent_test_expired",
+        "createdAt": "2026-11-18T05:51:59.411Z",
+        "scope": "sharePlan",
+        "target": "林老师",
+        "detail": "已过期的测试授权",
+        "expiresAt": "2026-11-25T05:51:59.411Z",
+        "revokedAt": null
+      }
+    ]
+  }
+}
